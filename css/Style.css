@@ -59,6 +59,9 @@ main {
     section {
         align-items: center;
         display: flex;
+        & a:link,a:visited,a:hover,a:active {
+        color: var(--accent-color);
+    }
     }
     section img, section video {
             width: max(80%,200px);
